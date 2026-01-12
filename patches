@@ -63,6 +63,7 @@ def main(args):
 
     subparsers = parser.add_subparsers(title='Subcommands',
                                        description='Valid subcommands',
+                                       required=True,
                                        help='Subcommand help')
 
     subparser = subparsers.add_parser('init',
